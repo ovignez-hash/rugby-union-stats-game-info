@@ -1,0 +1,567 @@
+﻿match_id,event_order,minute,added_time,side,team,event,player,player_replaced,score_home_after,score_away_after
+71988,1,4,,home,Ireland,penalty_goal,Sexton,,3,0
+71988,2,5,,away,New Zealand,try,,,3,5
+71988,3,8,,away,New Zealand,yellow_card,,,3,5
+71988,4,10,,home,Ireland,try,Murphy,,8,5
+71988,5,11,,home,Ireland,conversion,Sexton,,10,5
+71988,6,17,,home,Ireland,try,Stander,,15,5
+71988,7,21,,away,New Zealand,penalty_goal,Barrett,,15,8
+71988,8,24,,home,Ireland,penalty_goal,Sexton,,18,8
+71988,9,34,,home,Ireland,try,Murray,,23,8
+71988,10,35,,home,Ireland,conversion,Sexton,,25,8
+71988,11,,,,,half_time,,,25,8
+71988,12,48,,home,Ireland,try,Zebo,,30,8
+71988,13,52,,away,New Zealand,try,Perenara,,30,13
+71988,14,52,,away,New Zealand,conversion,Barrett,,30,15
+71988,15,56,,away,New Zealand,try,Smith,,30,20
+71988,16,57,,away,New Zealand,conversion,Barrett,,30,22
+71988,17,59,,home,Ireland,penalty_goal,Sexton,,33,22
+71988,18,64,,away,New Zealand,try,Barrett,,33,27
+71988,19,65,,away,New Zealand,conversion,Barrett,,33,29
+71988,20,76,,home,Ireland,try,Henshaw,,38,29
+71988,21,77,,home,Ireland,conversion,Sexton,,40,29
+266318,1,13,,away,Saracens,try,Ashton,,0,5
+266318,2,22,,away,Saracens,try,Kruis,,0,10
+266318,3,24,,away,Saracens,conversion,Farrell,,0,12
+266318,4,28,,home,Clermont,try,Lamerat,,5,12
+266318,5,28,,home,Clermont,conversion,Parra,,7,12
+266318,6,,,,,half_time,,,7,12
+266318,7,51,,away,Saracens,penalty_goal,Farrell,,7,15
+266318,8,52,,home,Clermont,try,Abendanon,,12,15
+266318,9,54,,home,Clermont,conversion,Parra,,14,15
+266318,10,58,,away,Saracens,penalty_goal,Farrell,,14,18
+266318,11,61,,home,Clermont,penalty_goal,Parra,,17,18
+266318,12,73,,away,Saracens,try,Goode,,17,23
+266318,13,74,,away,Saracens,conversion,Farrell,,17,25
+266318,14,79,,away,Saracens,penalty_goal,Farrell,,17,28
+1637943,1,2,,away,Clermont,penalty_goal,,,0,3
+1637943,2,9,,home,Toulouse,penalty_goal,,,3,3
+1637943,3,13,,away,Clermont,penalty_goal,,,3,6
+1637943,4,18,,home,Toulouse,penalty_goal,,,6,6
+1637943,5,28,,home,Toulouse,try,Huget,,11,6
+1637943,6,33,,home,Toulouse,yellow_card,Kolbe,,11,6
+1637943,7,33,,away,Clermont,penalty_goal,,,11,9
+1637943,8,,,,,half_time,,,11,9
+1637943,9,49,,home,Toulouse,penalty_goal,,,14,9
+1637943,10,51,,away,Clermont,penalty_goal,,,14,12
+1637943,11,55,,home,Toulouse,try,Huget,,19,12
+1637943,12,57,,home,Toulouse,conversion,,,21,12
+1637943,13,61,,away,Clermont,penalty_goal,,,21,15
+1637943,14,66,,home,Toulouse,penalty_goal,,,24,15
+1637943,15,73,,away,Clermont,penalty_goal,,,24,18
+2020152,1,9,,away,South Africa,penalty_goal,,,0,3
+2020152,2,23,,home,England,penalty_goal,,,3,3
+2020152,3,26,,away,South Africa,penalty_goal,,,3,6
+2020152,4,35,,home,England,penalty_goal,,,6,6
+2020152,5,39,,away,South Africa,penalty_goal,,,6,9
+2020152,6,40,,away,South Africa,penalty_goal,,,6,12
+2020152,7,,,,,half_time,,,6,12
+2020152,8,46,,away,South Africa,penalty_goal,,,6,15
+2020152,9,52,,home,England,penalty_goal,,,9,15
+2020152,10,58,,away,South Africa,penalty_goal,,,9,18
+2020152,11,60,,home,England,penalty_goal,,,12,18
+2020152,12,66,,away,South Africa,try,Mapimpi,,12,23
+2020152,13,67,,away,South Africa,conversion,,,12,25
+2020152,14,74,,away,South Africa,try,Kolbe,,12,30
+2020152,15,75,,away,South Africa,conversion,,,12,32
+3703085,1,12,,home,South Africa,penalty_goal,,,,
+3703085,2,17,,away,British & Irish Lions,penalty_goal,,,,
+3703085,3,19,,away,British & Irish Lions,try,Owens,,,
+3703085,4,37,,home,South Africa,penalty_goal,,,,
+3703085,5,56,,home,South Africa,try,Kolbe,,,
+3703085,6,63,,away,British & Irish Lions,penalty_goal,,,,
+3703085,7,67,,home,South Africa,penalty_goal,,,,
+3703085,8,75,,away,British & Irish Lions,penalty_goal,,,,
+3703085,9,80,,home,South Africa,penalty_goal,,,,
+4926754,1,9,0,home,Munster,try,Alex Kendellen,,5,0
+4926754,2,9,0,home,Munster,conversion,Joey Carbery,,7,0
+4926754,3,11,0,away,Toulouse,try,Romain Ntamack,,7,5
+4926754,4,12,0,away,Toulouse,conversion,Thomas Ramos,,7,7
+4926754,5,25,0,away,Toulouse,try,Matthis Lebel,,7,12
+4926754,6,26,0,away,Toulouse,conversion,Thomas Ramos,,7,14
+4926754,7,31,0,away,Toulouse,missed_drop_goal,Romain Ntamack,,7,14
+4926754,8,33,0,home,Munster,missed_penalty,Joey Carbery,,7,14
+4926754,9,38,0,home,Munster,try,Keith Earls,,12,14
+4926754,10,39,0,home,Munster,conversion,Joey Carbery,,14,14
+4926754,11,,,,,half_time,,,14,14
+4926754,12,42,0,home,Munster,missed_penalty,Joey Carbery,,14,14
+4926754,13,43,0,home,Munster,try,Mike Haley,,19,14
+4926754,14,44,0,home,Munster,conversion,Joey Carbery,,21,14
+4926754,15,44,0,away,Toulouse,substitution,Maxime Medard,Dimitri Delibes,21,14
+4926754,16,46,0,away,Toulouse,substitution,Cyril Baille,Rodrigue Neti,21,14
+4926754,17,46,0,away,Toulouse,substitution,Peato Mauvaka,Julien Marchand,21,14
+4926754,18,46,0,away,Toulouse,substitution,Anthony Jelonch,Rynhardt Elstadt,21,14
+4926754,19,50,0,away,Toulouse,yellow_card,Rory Arnold,,21,14
+4926754,20,50,0,away,Toulouse,substitution,David Ainu'u,Dorian Aldegheri,21,14
+4926754,21,50,0,home,Munster,substitution,John Ryan,Stephen Archer,21,14
+4926754,22,54,0,home,Munster,substitution,Diarmuid Barron,Niall Scannell,21,14
+4926754,23,54,0,home,Munster,substitution,Jeremy Loughman,Josh Wycherley,21,14
+4926754,24,57,0,home,Munster,penalty_goal,Joey Carbery,,24,14
+4926754,25,59,0,home,Munster,substitution,Craig Casey,Conor Murray,24,14
+4926754,26,59,0,home,Munster,substitution,Jason Jenkins,Jean Kleyn,24,14
+4926754,27,63,0,away,Toulouse,substitution,Joe Tekori,Emmanuel Meafou,24,14
+4926754,28,63,0,away,Toulouse,substitution,Selevasio Tolofua,Thibaud Flament,24,14
+4926754,29,63,0,away,Toulouse,substitution,Baptiste Germain,Pierre Fouyssac,24,14
+4926754,30,63,0,home,Munster,substitution,Jack Daly,Peter O'Mahony,24,14
+4926754,31,66,0,away,Toulouse,try,Matthis Lebel,,24,19
+4926754,32,67,0,away,Toulouse,conversion,Thomas Ramos,,24,21
+4926754,33,71,0,home,Munster,substitution,Tom Ahern,Fineen Wycherley,24,21
+4926754,34,71,0,home,Munster,substitution,Ben Healy,Mike Haley,24,21
+4926754,35,71,0,away,Toulouse,substitution,Pierre Fouyssac,Maxime Medard,24,21
+4926754,36,75,0,away,Toulouse,penalty_goal,Thomas Ramos,,24,24
+4926754,37,80,1,home,Munster,missed_penalty,Ben Healy,,24,24
+4926754,38,,,,,extra_time_start,,,24,24
+4926754,39,,,,,extra_time_half_time,,,24,24
+4926754,40,93,0,home,Munster,missed_drop_goal,Ben Healy,,24,24
+4926754,41,96,0,home,Munster,substitution,Conor Murray,Simon Zebo,24,24
+4926754,42,97,0,away,Toulouse,missed_drop_goal,Thomas Ramos,,24,24
+4926754,43,100,0,home,Munster,missed_drop_goal,Ben Healy,,24,24
+5141850,1,12,0,away,Crusaders,drop_goal,Richie Mo'unga,,0,3
+5141850,2,29,0,away,Crusaders,penalty_goal,Richie Mo'unga,,0,6
+5141850,3,39,0,away,Crusaders,try,Bryn Hall,,0,11
+5141850,4,40,0,away,Crusaders,conversion,Richie Mo'unga,,0,13
+5141850,5,,,,,half_time,,,0,13
+5141850,6,40,0,home,Blues,substitution,Dalton Papalii,Hoskins Sotutu,0,13
+5141850,7,43,0,home,Blues,substitution,Hoskins Sotutu,Dalton Papalii,0,13
+5141850,8,44,0,home,Blues,substitution,Bryce Heem,Roger Tuivasa-Sheck,0,13
+5141850,9,44,0,home,Blues,substitution,Luke Romano,Josh Goodhue,0,13
+5141850,10,45,0,away,Crusaders,penalty_goal,Richie Mo'unga,,0,16
+5141850,11,45,0,home,Blues,substitution,Dalton Papalii,Adrian Choat,0,16
+5141850,12,48,0,away,Crusaders,missed_drop_goal,Bryn Hall,,0,16
+5141850,13,51,0,away,Crusaders,substitution,Fletcher Newell,Oli Jager,0,16
+5141850,14,53,0,home,Blues,substitution,Soane Vikena,Kurt Eklund,0,16
+5141850,15,53,0,home,Blues,substitution,Karl Tu'inukuafe,Alex Hodgman,0,16
+5141850,16,53,0,home,Blues,substitution,Ofa Tuungafasi,Nepo Laulala,0,16
+5141850,17,58,0,away,Crusaders,substitution,Tamaiti Williams,George Bower,0,16
+5141850,18,58,0,away,Crusaders,substitution,Brodie McAlister,Codie Taylor,0,16
+5141850,19,58,0,away,Crusaders,substitution,Mitch Drummond,Bryn Hall,0,16
+5141850,20,58,0,home,Blues,try,Finlay Christie,,5,16
+5141850,21,59,0,home,Blues,conversion,Stephen Perofeta,,7,16
+5141850,22,66,0,away,Crusaders,missed_penalty,Richie Mo'unga,,7,16
+5141850,23,67,0,away,Crusaders,substitution,Braydon Ennor,David Havili,7,16
+5141850,24,67,0,away,Crusaders,substitution,George Bridge,Leicester Fainga'anuku,7,16
+5141850,25,71,0,home,Blues,substitution,Sam Nock,Finlay Christie,7,16
+5141850,26,75,0,away,Crusaders,try,Sevu Reece,,7,21
+5141850,27,77,0,away,Crusaders,missed_conversion,Richie Mo'unga,,7,21
+5141850,28,77,0,away,Crusaders,substitution,Quinten Strange,Pablo Matera,7,21
+5141850,29,77,0,home,Blues,substitution,Zarn Sullivan,Mark Tele'a,7,21
+5141850,30,77,0,away,Crusaders,substitution,Corey Kellow,Tom Christie,7,21
+7373703,1,1,0,home,New Zealand,yellow_card,Shannon Frizell,,0,0
+7373703,2,2,0,away,South Africa,penalty_goal,Handre Pollard,,0,3
+7373703,3,3,0,away,South Africa,substitution,Deon Fourie,Bongi Mbonambi,0,3
+7373703,4,12,0,away,South Africa,penalty_goal,Handre Pollard,,0,6
+7373703,5,16,0,home,New Zealand,penalty_goal,Richie Mo'unga,,3,6
+7373703,6,18,0,away,South Africa,penalty_goal,Handre Pollard,,3,9
+7373703,7,26,0,home,New Zealand,red_card,Sam Cane,,3,9
+7373703,8,31,0,away,South Africa,missed_drop_goal,Damian Willemse,,3,9
+7373703,9,33,0,away,South Africa,penalty_goal,Handre Pollard,,3,12
+7373703,10,37,0,home,New Zealand,penalty_goal,Richie Mo'unga,,6,12
+7373703,11,,,,,half_time,,,6,12
+7373703,12,41,0,away,South Africa,missed_drop_goal,Damian Willemse,,6,12
+7373703,13,44,0,away,South Africa,yellow_card,Siya Kolisi,,6,12
+7373703,14,51,0,away,South Africa,substitution,RG Snyman,Franco Mostert,6,12
+7373703,15,51,0,away,South Africa,substitution,Ox Nche,Steven Kitshoff,6,12
+7373703,16,54,0,home,New Zealand,substitution,Sam Whitelock,Shannon Frizell,6,12
+7373703,17,57,0,home,New Zealand,try,Beauden Barrett,,11,12
+7373703,18,57,0,away,South Africa,substitution,Jean Kleyn,Eben Etzebeth,11,12
+7373703,19,57,0,away,South Africa,substitution,Kwagga Smith,Duane Vermeulen,11,12
+7373703,20,65,0,home,New Zealand,substitution,Nepo Laulala,Tyrel Lomax,11,12
+7373703,21,65,0,home,New Zealand,substitution,Samisoni Taukei'aho,Codie Taylor,11,12
+7373703,22,65,0,home,New Zealand,substitution,Tamaiti Williams,Ethan de Groot,11,12
+7373703,23,65,0,away,South Africa,substitution,Trevor Nyakane,Frans Malherbe,11,12
+7373703,24,65,0,home,New Zealand,substitution,Finlay Christie,Aaron Smith,11,12
+7373703,25,65,0,away,South Africa,substitution,Willie le Roux,Damian Willemse,11,12
+7373703,26,70,0,away,South Africa,missed_drop_goal,Cheslin Kolbe,,11,12
+7373703,27,70,0,home,New Zealand,substitution,Anton Lienert-Brown,Will Jordan,11,12
+7373703,28,70,0,home,New Zealand,substitution,Dalton Papalii,Brodie Retallick,11,12
+7373703,29,72,0,away,South Africa,yellow_card,Cheslin Kolbe,,11,12
+7373703,30,72,0,away,South Africa,substitution,Jasper Wiese,Siya Kolisi,11,12
+7373703,31,74,0,home,New Zealand,substitution,Damian McKenzie,Richie Mo'unga,11,12
+7373703,32,75,0,away,South Africa,missed_drop_goal,Handre Pollard,,11,12
+8183672,1,4,0,away,Toulouse,penalty_goal,Blair Kinghorn,,0,3
+8183672,2,7,0,away,Toulouse,penalty_goal,Blair Kinghorn,,0,6
+8183672,3,18,0,home,Leinster,penalty_goal,Ross Byrne,,3,6
+8183672,4,22,0,away,Toulouse,substitution,Santiago Chocobares,Pita Ahki,3,6
+8183672,5,36,0,away,Toulouse,penalty_goal,Blair Kinghorn,,3,9
+8183672,6,39,0,away,Toulouse,missed_penalty,Blair Kinghorn,,3,9
+8183672,7,40,3,home,Leinster,penalty_goal,Ross Byrne,,6,9
+8183672,8,,,,,half_time,,,6,9
+8183672,9,40,0,home,Leinster,substitution,James Ryan,Jason Jenkins,6,9
+8183672,10,44,0,home,Leinster,substitution,Josh van der Flier,Will Connors,6,9
+8183672,11,46,0,home,Leinster,penalty_goal,Ross Byrne,,9,9
+8183672,12,54,0,away,Toulouse,substitution,Julien Marchand,Peato Mauvaka,9,9
+8183672,13,54,0,away,Toulouse,substitution,Joel Merkler,Dorian Aldegheri,9,9
+8183672,14,54,0,away,Toulouse,substitution,Richie Arnold,Emmanuel Meafou,9,9
+8183672,15,57,0,away,Toulouse,penalty_goal,Blair Kinghorn,,9,12
+8183672,16,57,0,away,Toulouse,substitution,Rodrigue Neti,Cyril Baille,9,12
+8183672,17,57,0,away,Toulouse,substitution,Thomas Ramos,Paul Costes,9,12
+8183672,18,59,0,home,Leinster,substitution,Jack Conan,Ryan Baird,9,12
+8183672,19,65,0,home,Leinster,penalty_goal,Ross Byrne,,12,12
+8183672,20,68,0,away,Toulouse,substitution,Joshua Brennan,François Cros,12,12
+8183672,21,68,0,home,Leinster,substitution,Ronan Kelleher,Dan Sheehan,12,12
+8183672,22,69,0,home,Leinster,substitution,Michael Ala'alatoa,Tadhg Furlong,12,12
+8183672,23,69,0,home,Leinster,substitution,Ciaran Frawley,Ross Byrne,12,12
+8183672,24,70,0,away,Toulouse,penalty_goal,Thomas Ramos,,12,15
+8183672,25,77,0,home,Leinster,penalty_goal,Ciaran Frawley,,15,15
+8183672,26,79,0,home,Leinster,missed_drop_goal,Ciaran Frawley,,15,15
+8183672,27,,,,,extra_time_start,,,15,15
+8183672,28,80,0,away,Toulouse,substitution,Emmanuel Meafou,Joshua Brennan,15,15
+8183672,29,81,0,home,Leinster,yellow_card,James Lowe,,15,15
+8183672,30,82,0,away,Toulouse,try,Matthis Lebel,,15,20
+8183672,31,84,0,away,Toulouse,conversion,Thomas Ramos,,15,22
+8183672,32,88,0,away,Toulouse,penalty_goal,Thomas Ramos,,15,25
+8183672,33,88,0,home,Leinster,substitution,Cian Healy,Andrew Porter,15,25
+8183672,34,89,0,away,Toulouse,red_card,Richie Arnold,,15,25
+8183672,35,90,1,home,Leinster,substitution,Andrew Porter,Cian Healy,15,25
+8183672,36,90,1,away,Toulouse,substitution,Paul Graou,Juan Cruz Mallia,15,25
+8183672,37,90,3,home,Leinster,try,Josh van der Flier,,20,25
+8183672,38,90,7,home,Leinster,conversion,Ciaran Frawley,,22,25
+8183672,39,,,,,extra_time_half_time,,,22,25
+8183672,40,90,0,away,Toulouse,substitution,François Cros,Emmanuel Meafou,22,25
+8183672,41,92,0,away,Toulouse,penalty_goal,Thomas Ramos,,22,28
+8183672,42,93,0,home,Leinster,substitution,Cian Healy,Andrew Porter,22,28
+8183672,43,95,0,away,Toulouse,penalty_goal,Thomas Ramos,,22,31
+8183672,44,96,0,away,Toulouse,substitution,Peato Mauvaka,Julien Marchand,22,31
+8290810,1,5,0,away,Bath,missed_penalty,Finn Russell,,0,0
+8290810,2,8,0,away,Bath,penalty_goal,Finn Russell,,0,3
+8290810,3,17,0,home,Northampton,missed_penalty,Fin Smith,,0,3
+8290810,4,19,0,home,Northampton,drop_goal,Fin Smith,,3,3
+8290810,5,21,0,away,Bath,red_card,Beno Obano,,3,3
+8290810,6,21,0,away,Bath,substitution,Juan Schoeman,Alfie Barbeary,3,3
+8290810,7,23,0,home,Northampton,try,Tommy Freeman,,8,3
+8290810,8,23,0,home,Northampton,conversion,Fin Smith,,10,3
+8290810,9,27,0,home,Northampton,try,Ollie Sleightholme,,15,3
+8290810,10,28,0,home,Northampton,missed_conversion,Fin Smith,,15,3
+8290810,11,30,0,away,Bath,try,Thomas du Toit,,15,8
+8290810,12,32,0,away,Bath,conversion,Finn Russell,,15,10
+8290810,13,,,,,half_time,,,15,10
+8290810,14,42,0,away,Bath,penalty_goal,Finn Russell,,15,13
+8290810,15,44,0,home,Northampton,substitution,George Hendy,Burger Odendaal,15,13
+8290810,16,47,0,home,Northampton,penalty_goal,Fin Smith,,18,13
+8290810,17,50,0,away,Bath,try,Will Muir,,18,18
+8290810,18,52,0,away,Bath,missed_conversion,Finn Russell,,18,18
+8290810,19,52,0,home,Northampton,substitution,Emmanuel Iyogun,Alex Waller,18,18
+8290810,20,52,0,away,Bath,substitution,Niall Annett,Tom Dunn,18,18
+8290810,21,52,0,away,Bath,substitution,Will Stuart,Juan Schoeman,18,18
+8290810,22,57,0,home,Northampton,substitution,Elliot Millar-Mills,Trevor Davison,18,18
+8290810,23,57,0,home,Northampton,substitution,Sam Matavesi,Curtis Langdon,18,18
+8290810,24,60,0,home,Northampton,substitution,Lewis Ludlam,Tom Pearson,18,18
+8290810,25,64,0,away,Bath,substitution,Miles Reid,Sam Underhill,18,18
+8290810,26,66,0,away,Bath,penalty_goal,Finn Russell,,18,21
+8290810,27,66,0,home,Northampton,substitution,Sam Graham,Juarno Augustus,18,21
+8290810,28,66,0,away,Bath,substitution,Josh Bayliss,Ted Hill,18,21
+8290810,29,66,0,away,Bath,substitution,Elliott Stooke,Quinn Roux,18,21
+8290810,30,70,0,home,Northampton,substitution,Temo Mayanavanua,Alex Moon,18,21
+8290810,31,70,0,home,Northampton,substitution,Tom James,Fin Smith,18,21
+8290810,32,72,0,home,Northampton,try,Alex Mitchell,,23,21
+8290810,33,74,0,home,Northampton,conversion,George Furbank,,25,21
+8290810,34,74,0,away,Bath,substitution,Sam Underhill,Miles Reid,25,21
+8290810,35,77,0,away,Bath,substitution,Miles Reid,Joe Cokanasiga,25,21
+8290810,36,78,0,away,Bath,substitution,Orlando Bailey,Cameron Redpath,25,21
+8352090,1,1,0,home,Bulls,penalty_goal,Johan Goosen,,3,0
+8352090,2,14,0,home,Bulls,penalty_goal,Johan Goosen,,6,0
+8352090,3,24,0,home,Bulls,try,Marco van Staden,,11,0
+8352090,4,25,0,home,Bulls,conversion,Johan Goosen,,13,0
+8352090,5,40,0,away,Glasgow Warriors,try,Scott Cummings,,13,5
+8352090,6,40,2,away,Glasgow Warriors,conversion,George Horne,,13,7
+8352090,7,,,,,half_time,,,13,7
+8352090,8,45,0,away,Glasgow Warriors,substitution,George Turner,Johnny Matthews,13,7
+8352090,9,45,0,away,Glasgow Warriors,substitution,Nathan McBeth,Jamie Bhatti,13,7
+8352090,10,47,0,home,Bulls,substitution,Nizaam Carr,Cameron Hanekom,13,7
+8352090,11,50,0,home,Bulls,substitution,Akker van der Merwe,Johann Grobbelaar,13,7
+8352090,12,50,0,home,Bulls,missed_drop_goal,Johan Goosen,,13,7
+8352090,13,51,0,home,Bulls,penalty_goal,Johan Goosen,,16,7
+8352090,14,53,0,away,Glasgow Warriors,try,George Turner,,16,12
+8352090,15,54,0,away,Glasgow Warriors,conversion,George Horne,,16,14
+8352090,16,59,0,away,Glasgow Warriors,substitution,Gregor Brown,Richie Gray,16,14
+8352090,17,59,0,away,Glasgow Warriors,substitution,Henco Venter,Rory Darge,16,14
+8352090,18,59,0,away,Glasgow Warriors,substitution,Jamie Dobie,Sebastian Cancelliere,16,14
+8352090,19,62,0,away,Glasgow Warriors,try,Huw Jones,,16,19
+8352090,20,64,0,away,Glasgow Warriors,conversion,George Horne,,16,21
+8352090,21,67,0,home,Bulls,substitution,Reinhardt Ludwig,Ruan Vermaak,16,21
+8352090,22,71,0,away,Glasgow Warriors,missed_penalty,George Horne,,16,21
+8352090,23,73,0,home,Bulls,substitution,Simphiwe Matanzima,Gerhard Steenekamp,16,21
+8352090,24,73,0,home,Bulls,substitution,Francois Klopper,Wilco Louw,16,21
+8352090,25,77,0,away,Glasgow Warriors,yellow_card,Tom Jordan,,16,21
+8332807,1,5,0,home,South Africa,yellow_card,Aphelele Fassi,,0,0
+8332807,2,6,0,away,New Zealand,try,Codie Taylor,,0,5
+8332807,3,8,0,away,New Zealand,conversion,Damian McKenzie,,0,7
+8332807,4,16,0,home,South Africa,try,Bongi Mbonambi,,5,7
+8332807,5,17,0,home,South Africa,missed_conversion,Sacha Feinberg-Mngomezulu,,5,7
+8332807,6,25,0,home,South Africa,substitution,Eben Etzebeth,Ruan Nortje,5,7
+8332807,7,29,0,home,South Africa,penalty_goal,Sacha Feinberg-Mngomezulu,,8,7
+8332807,8,32,0,away,New Zealand,try,Caleb Clarke,,8,12
+8332807,9,33,0,away,New Zealand,missed_conversion,Damian McKenzie,,8,12
+8332807,10,36,0,home,South Africa,penalty_goal,Sacha Feinberg-Mngomezulu,,11,12
+8332807,11,37,0,home,South Africa,substitution,Ruan Nortje,Ben-Jason Dixon,11,12
+8332807,12,39,0,home,South Africa,missed_drop_goal,Sacha Feinberg-Mngomezulu,,11,12
+8332807,13,,,,,half_time,,,11,12
+8332807,14,41,0,away,New Zealand,try,Jordie Barrett,,11,17
+8332807,15,41,0,away,New Zealand,conversion,Damian McKenzie,,11,19
+8332807,16,43,0,home,South Africa,substitution,Grant Williams,Cobus Reinach,11,19
+8332807,17,43,0,home,South Africa,substitution,Gerhard Steenekamp,Ox Nche,11,19
+8332807,18,43,0,home,South Africa,substitution,Malcolm Marx,Bongi Mbonambi,11,19
+8332807,19,43,0,home,South Africa,substitution,Vincent Koch,Frans Malherbe,11,19
+8332807,20,43,0,home,South Africa,substitution,Elrigh Louw,Jasper Wiese,11,19
+8332807,21,45,0,home,South Africa,penalty_goal,Sacha Feinberg-Mngomezulu,,14,19
+8332807,22,47,0,away,New Zealand,penalty_goal,Damian McKenzie,,14,22
+8332807,23,48,0,home,South Africa,substitution,Handre Pollard,Kurt-Lee Arendse,14,22
+8332807,24,49,0,home,South Africa,penalty_goal,Sacha Feinberg-Mngomezulu,,17,22
+8332807,25,50,0,home,South Africa,substitution,Kwagga Smith,Ruan Nortje,17,22
+8332807,26,51,0,away,New Zealand,try,Caleb Clarke,,17,27
+8332807,27,53,0,away,New Zealand,missed_conversion,Damian McKenzie,,17,27
+8332807,28,54,0,away,New Zealand,substitution,Ofa Tuungafasi,Tamaiti Williams,17,27
+8332807,29,57,0,away,New Zealand,substitution,Fletcher Newell,Tyrel Lomax,17,27
+8332807,30,60,0,home,South Africa,substitution,Ruan Nortje,Siya Kolisi,17,27
+8332807,31,62,0,away,New Zealand,substitution,Anton Lienert-Brown,Rieko Ioane,17,27
+8332807,32,65,0,away,New Zealand,substitution,Cortez Ratima,TJ Perenara,17,27
+8332807,33,65,0,away,New Zealand,substitution,Mark Tele'a,Will Jordan,17,27
+8332807,34,65,0,away,New Zealand,substitution,Asafo Aumua,Codie Taylor,17,27
+8332807,35,67,0,away,New Zealand,yellow_card,Ofa Tuungafasi,,17,27
+8332807,36,68,0,home,South Africa,try,Kwagga Smith,,22,27
+8332807,37,69,0,home,South Africa,conversion,Sacha Feinberg-Mngomezulu,,24,27
+8332807,38,69,0,away,New Zealand,substitution,Samipeni Finau,Ethan Blackadder,24,27
+8332807,39,69,0,away,New Zealand,substitution,Sam Darry,Tupou Vaa'i,24,27
+8332807,40,74,0,home,South Africa,try,Grant Williams,,29,27
+8332807,41,75,0,home,South Africa,conversion,Sacha Feinberg-Mngomezulu,,31,27
+8332807,42,77,0,home,South Africa,missed_penalty,Sacha Feinberg-Mngomezulu,,31,27
+8884237,1,4,0,home,England,penalty_goal,Marcus Smith,,3,0
+8884237,2,4,0,away,New Zealand,substitution,Asafo Aumua,Codie Taylor,3,0
+8884237,3,8,0,away,New Zealand,try,Mark Tele'a,,3,5
+8884237,4,9,0,away,New Zealand,conversion,Beauden Barrett,,3,7
+8884237,5,11,0,home,England,missed_drop_goal,Marcus Smith,,3,7
+8884237,6,12,0,home,England,penalty_goal,Marcus Smith,,6,7
+8884237,7,17,0,away,New Zealand,substitution,Anton Lienert-Brown,Rieko Ioane,6,7
+8884237,8,27,0,away,New Zealand,try,Will Jordan,,6,12
+8884237,9,28,0,away,New Zealand,conversion,Beauden Barrett,,6,14
+8884237,10,30,0,home,England,penalty_goal,Marcus Smith,,9,14
+8884237,11,34,0,away,New Zealand,substitution,Rieko Ioane,Anton Lienert-Brown,9,14
+8884237,12,36,0,home,England,penalty_goal,Marcus Smith,,12,14
+8884237,13,40,1,home,England,missed_drop_goal,Marcus Smith,,12,14
+8884237,14,,,,,half_time,,,12,14
+8884237,15,41,0,away,New Zealand,substitution,Patrick Tuipulotu,Tupou Vaa'i,12,14
+8884237,16,44,0,home,England,try,Immanuel Feyi-Waboso,,17,14
+8884237,17,45,0,home,England,conversion,Marcus Smith,,19,14
+8884237,18,52,0,home,England,substitution,Fin Baxter,Ellis Genge,19,14
+8884237,19,52,0,home,England,substitution,Dan Cole,Will Stuart,19,14
+8884237,20,52,0,home,England,substitution,Theo Dan,Jamie George,19,14
+8884237,21,59,0,home,England,penalty_goal,Marcus Smith,,22,14
+8884237,22,59,0,away,New Zealand,substitution,Cam Roigard,Cortez Ratima,22,14
+8884237,23,59,0,away,New Zealand,substitution,Damian McKenzie,Mark Tele'a,22,14
+8884237,24,59,0,away,New Zealand,substitution,Ofa Tuungafasi,Tamaiti Williams,22,14
+8884237,25,59,0,away,New Zealand,substitution,Pasilio Tosi,Tyrel Lomax,22,14
+8884237,26,59,0,home,England,substitution,Ben Curry,Tom Curry,22,14
+8884237,27,62,0,home,England,substitution,George Ford,Marcus Smith,22,14
+8884237,28,62,0,home,England,substitution,Harry Randall,Ben Spencer,22,14
+8884237,29,64,0,away,New Zealand,substitution,Anton Lienert-Brown,Jordie Barrett,22,14
+8884237,30,65,0,home,England,substitution,Alex Dombrandt,Chandler Cunningham-South,22,14
+8884237,31,66,0,away,New Zealand,penalty_goal,Damian McKenzie,,22,17
+8884237,32,66,0,away,New Zealand,substitution,Mark Tele'a,Jordie Barrett,22,17
+8884237,33,75,0,away,New Zealand,try,Mark Tele'a,,22,22
+8884237,34,76,0,away,New Zealand,conversion,Damian McKenzie,,22,24
+8884237,35,76,0,away,New Zealand,substitution,Samipeni Finau,Sam Cane,22,24
+8884237,36,76,0,home,England,substitution,Nick Isiekwe,Ollie Lawrence,22,24
+8884237,37,77,0,away,New Zealand,yellow_card,Anton Lienert-Brown,,22,24
+8884237,38,78,0,home,England,missed_penalty,George Ford,,22,24
+8884237,39,80,0,home,England,substitution,Jamie George,Theo Dan,22,24
+8884237,40,80,0,home,England,missed_drop_goal,George Ford,,22,24
+10031348,1,15,,home,Grenoble,penalty_goal,,,3,0
+10031348,2,23,,home,Grenoble,penalty_goal,,,6,0
+10031348,3,27,,away,Montauban,penalty_goal,,,6,3
+10031348,4,31,,away,Montauban,penalty_goal,,,6,6
+10031348,5,37,,away,Montauban,try,,,6,11
+10031348,6,40,,away,Montauban,drop_goal,,,6,14
+10031348,7,,,,,half_time,,,6,14
+10031348,8,44,,away,Montauban,try,,,6,19
+10031348,9,45,,away,Montauban,conversion,,,6,21
+10031348,10,48,,home,Grenoble,try,,,11,21
+10031348,11,49,,home,Grenoble,conversion,,,13,21
+10031348,12,58,,home,Grenoble,penalty_goal,,,16,21
+10031348,13,61,,home,Grenoble,penalty_goal,,,19,21
+10031348,14,74,,away,Montauban,penalty_goal,,,19,24
+10255780,1,6,0,away,British & Irish Lions,try,Duhan van der Merwe,,0,5
+10255780,2,9,0,away,British & Irish Lions,try,Ben White,,0,10
+10255780,3,10,0,away,British & Irish Lions,conversion,Fin Smith,,0,12
+10255780,4,20,0,away,British & Irish Lions,try,Duhan van der Merwe,,0,17
+10255780,5,36,0,away,British & Irish Lions,substitution,Ronan Kelleher,Luke Cowan-Dickie,0,17
+10255780,6,,,,,half_time,,,0,17
+10255780,7,40,0,home,Anzac XV,substitution,George Dyer,Jeff Toomaga-Allen,0,17
+10255780,8,40,0,home,Anzac XV,substitution,Kurt Eklund,Brandon Paenga-Amosa,0,17
+10255780,9,43,0,away,British & Irish Lions,try,Sione Tuipulotu,,0,22
+10255780,10,43,0,away,British & Irish Lions,conversion,Fin Smith,,0,24
+10255780,11,43,0,home,Anzac XV,substitution,Jock Campbell,Marika Koroibete,0,24
+10255780,12,46,0,home,Anzac XV,substitution,Harry McLaughlin-Phillips,AJ Lam,0,24
+10255780,13,49,0,away,British & Irish Lions,substitution,Finlay Bealham,Will Stuart,0,24
+10255780,14,49,0,home,Anzac XV,substitution,Joshua Fusitu'a,Aidan Ross,0,24
+10255780,15,49,0,away,British & Irish Lions,substitution,Owen Farrell,Huw Jones,0,24
+10255780,16,49,0,away,British & Irish Lions,substitution,Marcus Smith,Fin Smith,0,24
+10255780,17,54,0,home,Anzac XV,substitution,Kalani Thomas,Folau Fakatava,0,24
+10255780,18,54,0,home,Anzac XV,substitution,Matt Philip,Angus Blyth,0,24
+10255780,19,58,0,away,British & Irish Lions,substitution,Scott Cummings,Tadhg Beirne,0,24
+10255780,20,61,0,away,British & Irish Lions,try,Scott Cummings,,0,29
+10255780,21,61,0,away,British & Irish Lions,conversion,Marcus Smith,,0,31
+10255780,22,61,0,away,British & Irish Lions,substitution,Josh van der Flier,Ben Earl,0,31
+10255780,23,63,0,away,British & Irish Lions,try,Duhan van der Merwe,,0,36
+10255780,24,65,0,home,Anzac XV,substitution,Joe Brial,Hoskins Sotutu,0,36
+10255780,25,68,0,away,British & Irish Lions,try,Ronan Kelleher,,0,41
+10255780,26,68,0,home,Anzac XV,yellow_card,Shannon Frizell,,0,41
+10255780,27,74,0,away,British & Irish Lions,substitution,Alex Mitchell,Hugo Keenan,0,41
+10255780,28,75,0,away,British & Irish Lions,try,Henry Pollock,,0,46
+10255780,29,75,0,away,British & Irish Lions,conversion,Marcus Smith,,0,48
+10255780,30,78,0,home,Anzac XV,yellow_card,Joshua Fusitu'a,,0,48
+10990795,1,6,0,home,France,try,Louis Bielle-Biarrey,,5,0
+10990795,2,7,0,home,France,conversion,Thomas Ramos,,7,0
+10990795,3,9,0,away,England,try,Tom Roebuck,,7,5
+10990795,4,12,0,home,France,try,Louis Bielle-Biarrey,,12,5
+10990795,5,13,0,home,France,conversion,Thomas Ramos,,14,5
+10990795,6,18,0,away,England,try,Cadan Murley,,14,10
+10990795,7,22,0,home,France,penalty_goal,Thomas Ramos,,17,10
+10990795,8,25,0,away,England,try,Ollie Chessum,,17,15
+10990795,9,26,0,away,England,conversion,Fin Smith,,17,17
+10990795,10,33,0,away,England,try,Alex Coles,,17,22
+10990795,11,34,0,away,England,conversion,Fin Smith,,17,24
+10990795,12,37,0,away,England,penalty_goal,Fin Smith,,17,27
+10990795,13,38,0,away,England,substitution,Henry Pollock,Ben Earl,17,27
+10990795,14,40,1,away,England,yellow_card,Ellis Genge,,17,27
+10990795,15,40,1,home,France,penalty_try,,,24,27
+10990795,16,,,,,half_time,,,24,27
+10990795,17,40,0,away,England,substitution,Ben Earl,Henry Pollock,24,27
+10990795,18,40,0,home,France,substitution,Mickael Guillard,Temo Matiu,24,27
+10990795,19,41,0,home,France,try,Louis Bielle-Biarrey,,29,27
+10990795,20,42,0,home,France,conversion,Thomas Ramos,,31,27
+10990795,21,43,0,away,England,substitution,Bevan Rodd,Ben Earl,31,27
+10990795,22,46,0,home,France,substitution,Peato Mauvaka,Julien Marchand,31,27
+10990795,23,46,0,home,France,substitution,Demba Bamba,Dorian Aldegheri,31,27
+10990795,24,48,0,home,France,try,Theo Attissogbe,,36,27
+10990795,25,49,0,home,France,conversion,Thomas Ramos,,38,27
+10990795,26,50,0,away,England,try,Ollie Chessum,,38,32
+10990795,27,50,0,away,England,substitution,Luke Cowan-Dickie,Jamie George,38,32
+10990795,28,50,0,away,England,substitution,Jack van Poortvliet,Ben Spencer,38,32
+10990795,29,51,0,away,England,substitution,Ben Earl,Bevan Rodd,38,32
+10990795,30,54,0,away,England,substitution,Henry Pollock,Alex Coles,38,32
+10990795,31,54,0,away,England,substitution,Marcus Smith,Elliot Daly,38,32
+10990795,32,56,0,away,England,try,Marcus Smith,,38,37
+10990795,33,57,0,away,England,conversion,Marcus Smith,,38,39
+10990795,34,62,0,away,England,substitution,Sam Underhill,Guy Pepper,38,39
+10990795,35,62,0,home,France,substitution,Rodrigue Neti,Jean-Baptiste Gros,38,39
+10990795,36,65,0,home,France,try,Louis Bielle-Biarrey,,43,39
+10990795,37,65,0,home,France,conversion,Thomas Ramos,,45,39
+10990795,38,65,0,home,France,substitution,Joshua Brennan,Emmanuel Meafou,45,39
+10990795,39,72,0,home,France,yellow_card,Demba Bamba,,45,39
+10990795,40,75,0,away,England,substitution,Chandler Cunningham-South,Ben Earl,45,39
+10990795,41,75,0,away,England,substitution,Bevan Rodd,Ellis Genge,45,39
+10990795,42,75,0,away,England,substitution,Trevor Davison,Joe Heyes,45,39
+10990795,43,76,0,away,England,try,Tommy Freeman,,45,44
+10990795,44,77,0,away,England,conversion,Marcus Smith,,45,46
+10990795,45,77,0,home,France,substitution,Hugo Auradou,Charles Ollivon,45,46
+10990795,46,77,0,home,France,substitution,Jean-Baptiste Gros,Rodrigue Neti,45,46
+10990795,47,82,0,home,France,penalty_goal,Thomas Ramos,,48,46
+11837964,1,2,0,away,Ulster,try,Nick Timoney,,0,5
+11837964,2,3,0,away,Ulster,conversion,Nathan Doak,,0,7
+11837964,3,5,0,home,Montpellier,try,Gabriel N'Gandebe,,5,7
+11837964,4,6,0,home,Montpellier,conversion,Domingo Miotti,,7,7
+11837964,5,15,0,home,Montpellier,try,Donovan Taofifenua,,12,7
+11837964,6,16,0,home,Montpellier,conversion,Domingo Miotti,,14,7
+11837964,7,27,0,away,Ulster,try,Cormac Izuchukwu,,14,12
+11837964,8,31,0,home,Montpellier,try,Billy Vunipola,,19,12
+11837964,9,32,0,home,Montpellier,conversion,Domingo Miotti,,21,12
+11837964,10,37,0,home,Montpellier,try,Alex Becognee,,26,12
+11837964,11,,,,,half_time,,,26,12
+11837964,12,44,0,home,Montpellier,try,Donovan Taofifenua,,31,12
+11837964,13,45,0,home,Montpellier,conversion,Domingo Miotti,,33,12
+11837964,14,48,0,home,Montpellier,try,Lenni Nouchi,,38,12
+11837964,15,49,0,home,Montpellier,conversion,Domingo Miotti,,40,12
+11837964,16,49,0,away,Ulster,substitution,Scott Wilson,Tom O'Toole,40,12
+11837964,17,49,0,away,Ulster,substitution,Eric O'Sullivan,Angus Bell,40,12
+11837964,18,49,0,home,Montpellier,substitution,Marco Tauleigne,Billy Vunipola,40,12
+11837964,19,51,0,home,Montpellier,substitution,Adam Beard,Florian Verhaeghe,40,12
+11837964,20,55,0,away,Ulster,try,Robert Baloucoune,,40,17
+11837964,21,55,0,away,Ulster,conversion,Nathan Doak,,40,19
+11837964,22,55,0,home,Montpellier,substitution,Leo Coly,Domingo Miotti,40,19
+11837964,23,56,0,away,Ulster,substitution,Bryn Ward,Juarno Augustus,40,19
+11837964,24,56,0,home,Montpellier,substitution,Lyam Akrab,Jordan Uelese,40,19
+11837964,25,57,0,home,Montpellier,substitution,Baptiste Erdocio,Enzo Forletta,40,19
+11837964,26,57,0,home,Montpellier,substitution,Wilfrid Hounkpatin,Mohamed Haouas,40,19
+11837964,27,57,0,away,Ulster,substitution,Ethan Mcilroy,Jude Postlethwaite,40,19
+11837964,28,58,0,home,Montpellier,try,Baptiste Erdocio,,45,19
+11837964,29,59,0,home,Montpellier,conversion,Leo Coly,,47,19
+11837964,30,61,0,away,Ulster,substitution,Charlie Irvine,Harry Sheridan,47,19
+11837964,31,63,0,home,Montpellier,try,Wilfrid Hounkpatin,,52,19
+11837964,32,64,0,home,Montpellier,conversion,Leo Coly,,54,19
+11837964,33,64,0,home,Montpellier,substitution,Jon Echegaray,Tom Banks,54,19
+11837964,34,64,0,away,Ulster,substitution,Jake Flannery,Jack Murphy,54,19
+11837964,35,64,0,away,Ulster,substitution,Conor McKee,Nathan Doak,54,19
+11837964,36,66,0,home,Montpellier,substitution,Thomas Darmon,Auguste Cadot,54,19
+11837964,37,72,0,away,Ulster,try,Mike Lowry,,54,24
+11837964,38,72,0,away,Ulster,conversion,Jake Flannery,,54,26
+11837964,39,76,0,away,Ulster,substitution,James McCormick,Tom Stewart,54,26
+11837964,40,78,0,home,Montpellier,try,Arthur Vincent,,59,26
+12078702,1,5,0,home,Toulouse,try,Peato Mauvaka,,5,0
+12078702,2,6,0,home,Toulouse,conversion,Romain Ntamack,,7,0
+12078702,3,7,0,away,Montpellier,substitution,Christopher Tolofua,Jordan Uelese,7,0
+12078702,4,14,0,away,Montpellier,substitution,Justo Piccardo,Arthur Vincent,7,0
+12078702,5,19,0,away,Montpellier,substitution,Jordan Uelese,Christopher Tolofua,7,0
+12078702,6,23,0,away,Montpellier,penalty_goal,Domingo Miotti,,7,3
+12078702,7,25,0,home,Toulouse,penalty_goal,Romain Ntamack,,10,3
+12078702,8,29,0,away,Montpellier,penalty_goal,Domingo Miotti,,10,6
+12078702,9,32,0,home,Toulouse,try,Peato Mauvaka,,15,6
+12078702,10,33,0,home,Toulouse,conversion,Romain Ntamack,,17,6
+12078702,11,36,0,home,Toulouse,try,Antoine Dupont,,22,6
+12078702,12,37,0,home,Toulouse,substitution,Thibaud Flament,Joshua Brennan,22,6
+12078702,13,39,0,home,Toulouse,penalty_goal,Romain Ntamack,,25,6
+12078702,14,,,,,half_time,,,25,6
+12078702,15,41,0,away,Montpellier,try,Justo Piccardo,,25,11
+12078702,16,41,0,away,Montpellier,conversion,Domingo Miotti,,25,13
+12078702,17,42,0,home,Toulouse,yellow_card,Matthis Lebel,,25,13
+12078702,18,50,0,home,Toulouse,substitution,David Ainu'u,Rodrigue Neti,25,13
+12078702,19,50,0,home,Toulouse,substitution,Julien Marchand,Peato Mauvaka,25,13
+12078702,20,50,0,home,Toulouse,substitution,Dorian Aldegheri,Joel Merkler,25,13
+12078702,21,50,0,away,Montpellier,substitution,Wilfrid Hounkpatin,Mohamed Haouas,25,13
+12078702,22,52,0,home,Toulouse,penalty_goal,Romain Ntamack,,28,13
+12078702,23,52,0,away,Montpellier,substitution,Thomas Darmon,Gabriel N'Gandebe,28,13
+12078702,24,52,0,away,Montpellier,substitution,Enzo Forletta,Baptiste Erdocio,28,13
+12078702,25,56,0,away,Montpellier,substitution,Christopher Tolofua,Jordan Uelese,28,13
+12078702,26,57,0,away,Montpellier,substitution,Leo Coly,Domingo Miotti,28,13
+12078702,27,60,0,away,Montpellier,substitution,Alexander Masibaka,Billy Vunipola,28,13
+12078702,28,62,0,away,Montpellier,try,Leo Coly,,28,18
+12078702,29,62,0,away,Montpellier,conversion,Leo Coly,,28,20
+12078702,30,63,0,home,Toulouse,substitution,Paul Graou,Antoine Dupont,28,20
+12078702,31,63,0,home,Toulouse,substitution,Kalvin Gourgues,Pierre-Louis Barassi,28,20
+12078702,32,63,0,home,Toulouse,substitution,Clement Verge,Emmanuel Meafou,28,20
+12078702,33,63,0,away,Montpellier,substitution,Adam Beard,Tyler DuGuid,28,20
+12078702,34,68,0,home,Toulouse,substitution,Matthis Lebel,Blair Kinghorn,28,20
+12078702,35,70,0,away,Montpellier,substitution,Tyler DuGuid,Florian Verhaeghe,28,20
+12078702,36,74,0,home,Toulouse,substitution,Antoine Dupont,Romain Ntamack,28,20
+12078702,37,77,0,home,Toulouse,substitution,Pierre-Louis Barassi,Santiago Chocobares,28,20
+11828672,1,4,0,home,England,try,Henry Slade,,5,0
+11828672,2,31,0,home,England,try,Jack van Poortvliet,,10,0
+11828672,3,31,0,home,England,conversion,Fin Smith,,12,0
+11828672,4,35,0,home,England,try,Ben Earl,,17,0
+11828672,5,36,0,home,England,conversion,Fin Smith,,19,0
+11828672,6,38,0,away,New Zealand,try,Ethan de Groot,,19,5
+11828672,7,,,,,half_time,,,19,5
+11828672,8,42,0,home,England,try,Ollie Chessum,,24,5
+11828672,9,51,0,away,New Zealand,try,Beauden Barrett,,24,10
+11828672,10,51,0,away,New Zealand,conversion,Damian McKenzie,,24,12
+11828672,11,51,0,away,New Zealand,substitution,George Bower,Ethan de Groot,24,12
+11828672,12,51,0,away,New Zealand,substitution,Rieko Ioane,Will Jordan,24,12
+11828672,13,52,0,home,England,substitution,George Martin,Alex Coles,24,12
+11828672,14,52,0,home,England,substitution,Greg Fisilau,Ben Curry,24,12
+11828672,15,52,0,home,England,substitution,Ellis Genge,Fin Baxter,24,12
+11828672,16,52,0,home,England,substitution,Luke Cowan-Dickie,Jamie George,24,12
+11828672,17,52,0,home,England,substitution,Will Stuart,Joe Heyes,24,12
+11828672,18,55,0,home,England,substitution,Marcus Smith,Fin Smith,24,12
+11828672,19,55,0,away,New Zealand,substitution,Anton Segner,Tupou Vaa'i,24,12
+11828672,20,55,0,away,New Zealand,substitution,Asafo Aumua,Codie Taylor,24,12
+11828672,21,56,0,home,England,penalty_goal,Marcus Smith,,27,12
+11828672,22,62,0,home,England,try,Seb Atkinson,,32,12
+11828672,23,63,0,home,England,conversion,Marcus Smith,,34,12
+11828672,24,63,0,home,England,substitution,Ben Spencer,Jack van Poortvliet,34,12
+11828672,25,63,0,away,New Zealand,substitution,Leicester Fainga'anuku,Anton Lienert-Brown,34,12
+11828672,26,63,0,away,New Zealand,substitution,Pasilio Tosi,Fletcher Newell,34,12
+11828672,27,66,0,away,New Zealand,substitution,Cortez Ratima,Cam Roigard,34,12
+11828672,28,66,0,away,New Zealand,substitution,Richie Mo'unga,Beauden Barrett,34,12
+11828672,29,66,0,home,England,substitution,Henry Pollock,Cadan Murley,34,12
+11828672,30,67,0,home,England,substitution,Alex Coles,George Martin,34,12
+11828672,31,79,0,home,England,substitution,George Martin,Alex Coles,34,12
+11828672,32,80,0,home,England,penalty_goal,Marcus Smith,,37,12
