@@ -4,7 +4,7 @@
 
 The full dataset holds 10,574 matches of 12 competitions: scores by half, venue, referee, team statistics, 199,486 player lines with their statistics, and the minute of every try, kick, card and substitution. Three tables joined on `match_id`, the same key as our Rugby Union Opening & Closing Odds file.
 
-🏉 **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/rlvdtg?utm_source=github&utm_medium=dataset&utm_campaign=rugby_stats&utm_content=hero)** — 10,574 matches, February 2016 to November 30, 2026
+🏉 **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/rugby-union-stats-game-info/?utm_source=github&utm_medium=dataset&utm_campaign=rugby_stats&utm_content=hero)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/rlvdtg?utm_source=github&utm_medium=dataset&utm_campaign=rugby_stats&utm_content=hero) — 10,574 matches, February 2016 to November 30, 2026
 
 ---
 
@@ -130,6 +130,6 @@ Also on [Hugging Face](https://huggingface.co/datasets/oliviersportsdata/Rugby-U
 
 ---
 
-👉 🏉 **[→ Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/rlvdtg?utm_source=github&utm_medium=dataset&utm_campaign=rugby_stats&utm_content=bottom)** 👈
+👉 🏉 **[→ Get the full dataset on Whop](https://whop.com/oliviersportsdata/rugby-union-stats-game-info/?utm_source=github&utm_medium=dataset&utm_campaign=rugby_stats&utm_content=bottom)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/rlvdtg?utm_source=github&utm_medium=dataset&utm_campaign=rugby_stats&utm_content=bottom) 👈
 
 *Olivier Sports Data — From Chicken Area 🐔*
